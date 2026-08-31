@@ -134,7 +134,7 @@ creation fails loudly instead of silently truncating or colliding.
 Reaching that ceiling in a real system means a scheme migration (wider
 alphabet or longer codes), not a workaround baked into this code.
 
-**Data storage — relational DB (SQLite for dev, Postgres in prod) plus
+**Data storage — relational DB plus
 Redis cache, not a plain key-value store.** The workload is extremely
 read-heavy (every click is a read) and writes are rare by comparison
 (one write per shorten). That shape is exactly what a read-through
