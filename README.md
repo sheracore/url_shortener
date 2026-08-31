@@ -20,6 +20,7 @@ CREATE USER url_shortener_user WITH PASSWORD 'your_password'
 GRANT ALL PRIVILEGES ON DATABASE url_shortener TO url_shortener_user
 GRANT USAGE, CREATE ON SCHEMA public TO url_shortener_user;
 ALTER DATABASE url_shortener OWNER TO url_shortener_user;
+ALTER USER url_shortener_user CREATEDB;
 ```
 
 ### Run the project
