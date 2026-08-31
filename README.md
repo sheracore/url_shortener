@@ -38,9 +38,6 @@ export USE_REDIS=true
 export REDIS_URL=redis://localhost:6379/1
 ```
 
-(Swap `DATABASES` in `config/settings.py` to Postgres for production —
-SQLite is fine for local dev/tests but not for concurrent writes.)
-
 ## API
 
 **Shorten a URL**
