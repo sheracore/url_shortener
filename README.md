@@ -89,8 +89,7 @@ and Django's ORM + migrations + admin give a complete, batteries-included
 path to the "admin reports" bonus requirement for free (`admin.py`).
 
 **Short code generation — obfuscated base62(primary key), not a raw
-sequential encoding, and not a random string either.** This is the one
-decision worth defending hardest in the interview. Two naive options
+sequential encoding, and not a random string either.** Two naive options
 and why neither was used on its own:
 
 - *Random 5-char code, checked for uniqueness on insert.* Needs a
@@ -124,7 +123,7 @@ gets both properties at once:
   costs nothing on the hot path; the ~7µs permutation only runs once,
   at creation time.
 
-Caveat worth stating out loud in the interview: this is *obfuscation*
+This is *obfuscation*
 via a keyed permutation, not authenticated cryptographic security. If
 `SECRET_KEY` ever leaks, codes become invertible. That's an accepted
 trade-off for a URL shortener (the codes were never meant to be secret
