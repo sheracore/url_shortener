@@ -77,14 +77,6 @@ output).
 
 ## Design Justification
 
-**Why Django + DRF, not raw FastAPI (which the brief allowed as an
-alternative)?** The brief explicitly says "free to choose any other
-Python framework." Django was chosen here to show it fits the same
-job just as cleanly: DRF's `APIView` + serializers give the same
-request validation and structured responses FastAPI + Pydantic would,
-and Django's ORM + migrations + admin give a complete, batteries-included
-path to the "admin reports" bonus requirement for free (`admin.py`).
-
 **Short code generation — obfuscated base62(primary key), not a raw
 sequential encoding, and not a random string either.** Two naive options
 and why neither was used on its own:
