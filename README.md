@@ -29,7 +29,7 @@ python manage.py migrate
 python manage.py runserver
 ```
 
-By default it runs on Django's in-memory cache and SQLite so it works
+By default it runs on Django's in-memory cache so it works
 out of the box with zero external services. For a real deployment,
 set environment variables to point at real infrastructure:
 
